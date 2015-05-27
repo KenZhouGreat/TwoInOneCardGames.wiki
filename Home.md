@@ -10,6 +10,6 @@ Brief view:
 
 ----------------------------------------------------------------
 
-![Set game](http://i1.tietuku.com/8d24e869005926f2.png)
+![Set game](http://i1.tietuku.com/e531a286dabc3b9d.png)
 
 
